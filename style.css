@@ -1,0 +1,36 @@
+div{
+    height: 100px;
+    width: 130px;
+    animation-name: fareed;
+    animation-duration: 10s;
+    animation-delay: 2s;
+    position: relative;
+    background-color:red ;
+}
+@keyframes fareed{
+  0%{
+    background-color: aqua;
+    left: 0px;
+    top:0px;
+  }
+  25%{
+    background-color: aquamarine;
+    left: 1300px;
+    top:0px;
+  }
+  50%{
+    background-color: blueviolet;
+    left:1300px;
+    top:650px;
+  }
+  75%{
+    background-color: brown;
+    left:0px;
+    top :650px;
+  }
+  100%{
+    background-color: blue;
+    left: 0px;
+    top:0px;
+  }
+}
